@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://idetourtravel.com/sitemap.xml
+
+# Disallow admin and sensitive areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /.env
+Disallow: /config/
+Disallow: /node_modules/
+
+# Allow important pages
+Allow: /
+Allow: /#layanan
+Allow: /#jadwal
+Allow: /#paket
+Allow: /#fasilitas
+Allow: /#testimoni
+Allow: /#galeri
+Allow: /#faq
+Allow: /#kontak
+
+# Crawl delay
+Crawl-delay: 1
